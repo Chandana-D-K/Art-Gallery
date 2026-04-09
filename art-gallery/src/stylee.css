@@ -1,0 +1,250 @@
+/* ===== GENERAL PAGE STYLING ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fdfdfd;
+  color: #333;
+}
+
+h2, h3 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background: #e3f2fd; /* soft light blue */
+  padding: 12px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+}
+
+/* If you want a logo/brand name on left */
+nav .logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Navbar Links */
+nav ul {
+  list-style: none;
+  display: flex;   /* makes links horizontal */
+  gap: 25px;       /* spacing between links */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+}
+
+nav ul li a {
+  color: #2c3e50;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #1976d2; /* soft blue hover */
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  height: 55vh; /* reduced height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80")
+    no-repeat center center/cover;
+  color: #fff;
+}
+
+.hero-overlay {
+  max-width: 600px;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+}
+
+.hero h2 {
+  font-size: 34px; /* smaller */
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #ffeaa7; /* soft yellow for better contrast */
+}
+
+.hero p {
+  font-size: 16px;
+  color: #f1f1f1;
+}
+
+/* ===== ART GRID ===== */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); /* bigger cards */
+  gap: 35px;
+  padding: 40px;
+}
+
+/* ===== ART CARD ===== */
+.art-card {
+  background: #fdfdfd; /* very light neutral */
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.art-card:nth-child(2n) {
+  background: #f9f9ff; /* light lavender */
+}
+
+.art-card:nth-child(3n) {
+  background: #f0fdf4; /* light mint green */
+}
+
+.art-card:nth-child(4n) {
+  background: #fffaf0; /* light cream */
+}
+
+.art-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.art-card img {
+  width: 100%;
+  height: 260px; /* slightly larger */
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.art-card h3 {
+  margin: 14px;
+  font-size: 22px;
+  color: #2c3e50;
+}
+
+.art-card p {
+  margin: 0 14px 16px;
+  color: #555;
+}
+
+/* ===== ARTWORK DETAIL PAGE ===== */
+.artwork-detail {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.artwork-detail img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.artwork-detail h2 {
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.artwork-detail p {
+  margin: 8px 0;
+  color: #555;
+}
+
+/* ===== CONTACT FORM ===== */
+form {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+form input,
+form textarea,
+form button {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+form button {
+  background: #2575fc;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+form button:hover {
+  background: #1a5edb;
+}
+
+/* ===== ADMIN TABLE ===== */
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+table th,
+table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  color: #333;
+}
+
+table th {
+  background: #f7f7f7;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+table tr:hover {
+  background: #fafafa;
+}
